@@ -114,13 +114,13 @@ function App() {
           <form id="note-form" className="composer" onSubmit={addNote}>
             <textarea
               id="note-input"
-              maxLength="300"
+              maxLength="500"
               placeholder="Write something smart..."
               value={noteText}
               onChange={handleInput}
             ></textarea>
             <div className="form-footer">
-              <span id="char-count">{count} / 300</span>
+              <span id="char-count">{count} / 500</span>
               <button className="primary-button" type="submit">
                 <span aria-hidden="true">＋</span> Add note
               </button>
@@ -146,7 +146,7 @@ function App() {
                   <div className="edit-form">
                     <textarea
                       aria-label="Edit note"
-                      maxLength="300"
+                      maxLength="500"
                       value={editingText}
                       onChange={(e) => setEditingText(e.target.value)}
                     />
